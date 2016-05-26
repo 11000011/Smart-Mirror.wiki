@@ -1,0 +1,5 @@
+Welcome to the Smart-Mirror wiki!
+
+[[Vim Config|vim]]
+
+[[Working with forks|forks]]
