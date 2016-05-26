@@ -3,7 +3,7 @@ you need to do some steps. I am assuming you have cloned your fork to a folder o
 
 From inside that folder,
 If you execute `git push origin BRANCH_NAME` then the particular branch on your own repository is updated.
-Similarly if you do `git pull origin BRANCH_NAME` then your the branch on your copy of this project is downloaded not the branch of this project. Therefore, `origin` refers to the source `yourusername/Smart-Mirror` not the main source present at 11000011/Smart-Mirror
+Similarly if you do `git pull origin BRANCH_NAME` then your the branch on your copy of this project is downloaded not the branch of this project. Therefore, `origin` refers to the source `yourusername/Smart-Mirror` not the main source present at `11000011/Smart-Mirror`
 
 Now, how will you update your copy, i.e. `github.com/yourusername/Smart-Mirror` to the original `github.com/11000011/Smart-Mirror`???
 
