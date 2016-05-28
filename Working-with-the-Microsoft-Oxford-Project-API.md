@@ -15,9 +15,11 @@ In order to identify a face in an image, you need to :
 
 # Creating a Person Group
 
+```
 Request: `PUT`  
 Url    : `https://api.projectoxford.ai/face/v1.0/persongroups/\{GroupId\}`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -42,9 +44,11 @@ X-Powered-By: ASP.NET
 
 # Creating a Person in a Person Group
 
+```
 Request: `POST`  
 Url    : `https://api.projectoxford.ai/face/v1.0/persongroups/\{GroupId\}/persons`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -74,9 +78,11 @@ X-Powered-By: ASP.NET
 
 # Adding faces to a person
 
+```
 Request: `POST`  
 Url    : `https://api.projectoxford.ai/face/v1.0/persongroups/\{GroupId\}/persons/\{PersonID\}/persistedFaces`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -102,9 +108,11 @@ X-Powered-By: ASP.NET
 
 # Training the personGroup
 
+```
 Request: `POST`  
 Url    : `https://api.projectoxford.ai/face/v1.0/persongroups/\{GroupId\}/train`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -128,9 +136,11 @@ X-Powered-By: ASP.NET
 
 # Checking status of training
 
+```
 Request: `GET`  
 Url    : `https://api.projectoxford.ai/face/v1.0/persongroups/\{GroupId\}/training`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -166,9 +176,11 @@ First you need to detect the faces in the image:
 
 ## Detecting
 
+```
 Request: `POST`  
 Url    : `https://api.projectoxford.ai/face/v1.0/detect`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
@@ -205,9 +217,11 @@ You might get more than one faceId if there are more than one people in the imag
 
 ## Identification
 
+```
 Request: `POST`  
 Url    : `https://api.projectoxford.ai/face/v1.0/identify`  
 Header : `Ocp-Apim-Subscription-Key: KEY`  
+```
 Body   :  
 ``` json
 {
