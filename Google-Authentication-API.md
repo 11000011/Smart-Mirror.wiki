@@ -26,10 +26,10 @@ $.ajax({
 The returned object will be of the form:
 ``` json
 {
-    "device_code": "blah/foobar", 
-    "expires_in": 1800, 
-    "interval": 5, 
-    "user_code": "bla", 
+    "device_code": "blah/foobar",
+    "expires_in": 1800,
+    "interval": 5,
+    "user_code": "bla",
     "verification_url": "https://www.google.com/device"
 }
 ```
@@ -44,13 +44,17 @@ Once the user has done that, we can fetch the access and refresh tokens using:
 $.ajax({
   url: https://www.googleapis.com/oauth2/v4/token,
   data: {
-    client_id: "foo",      
+    client_id: "foo",
     client_secret: "bar",
     code="device code from previous response",
     grant_type: "http://oauth.net/grant_type/device/1.0"
   },
   type: "POST",
   dataType: "json"
+}).done(function(json) {
+  if (json.access_token) {
+    gapi.auth.setToken(json);
+  }
 });
 ```
 If user has not accepted it yet:
@@ -80,7 +84,7 @@ After that, the calendar api should be loaded.
 
 ## Handling expiring tokens
 
-Once the authorized tokens expire, the APIs will start returning a status `401`.  
+Once the authorized tokens expire, the APIs will start returning a status `401`.
 Then we will need to reauthorize using the refresh token.
 
 ```
