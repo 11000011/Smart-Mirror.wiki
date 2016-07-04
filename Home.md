@@ -1,9 +1,11 @@
 Welcome to the Smart-Mirror wiki!
 
-[[Vim Config|vim]]
+* [[Technologies Used|Technologies]]
 
-[[Working with forks|forks]]
+* [[Microsoft Face Api|Working-with-the-Microsoft-Oxford-Project-API]]
 
-[[Microsoft Face Api|Working-with-the-Microsoft-Oxford-Project-API]]
+* [[Google OAuth2 Api|Google-Authentication-API]]
 
-[[Google OAuth2 Api|Google-Authentication-API]]
+* [[Working with forks|forks]]
+
+* [[Vim Config|vim]]
